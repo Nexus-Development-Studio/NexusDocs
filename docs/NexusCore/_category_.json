@@ -1,0 +1,11 @@
+{
+  "label": "NexusCore",
+  "position": 1,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "title": "NexusCore",
+    "description": "Documentation for the NexusCore plugin."
+  }
+}

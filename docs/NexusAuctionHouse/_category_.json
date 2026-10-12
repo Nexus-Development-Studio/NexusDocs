@@ -1,0 +1,11 @@
+{
+  "label": "NexusAuctionHouse",
+  "position": 2,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "title": "NexusAuctionHouse",
+    "description": "Documentation for the NexusAuctionHouseplugin."
+  }
+}

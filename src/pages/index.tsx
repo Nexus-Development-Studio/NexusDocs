@@ -1,43 +1,72 @@
 import type {ReactNode} from 'react';
-import clsx from 'clsx';
 import Link from '@docusaurus/Link';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
-import HomepageFeatures from '@site/src/components/HomepageFeatures';
 import Heading from '@theme/Heading';
 
 import styles from './index.module.css';
 
-function HomepageHeader() {
-  const {siteConfig} = useDocusaurusContext();
+type Plugin = {
+  name: string;
+  description?: string;
+  link: string;
+  cover: string;
+};
+
+// Edit the links to match your real doc URLs
+const plugins: Plugin[] = [
+  {
+    name: 'NexusCore',
+    link: '/docs/nexuscore/commands',
+    cover: '/img/core.png',
+  },
+  {
+    name: 'NexusAuctionHouse',
+    description: 'NexusAuctionHousePlus is also included in this doc!',
+    link: '/docs/nah/installation',
+    cover: '/img/nah.png',
+  },
+];
+
+function PluginCard({name, description, link, cover}: Plugin) {
   return (
-    <header className={clsx('hero hero--primary', styles.heroBanner)}>
-      <div className="container">
-        <Heading as="h1" className="hero__title">
-          {siteConfig.title}
+    <Link to={link} className={styles.card}>
+      <img src={useBaseUrl(cover)} alt={name} className={styles.cardCover} />
+      <div className={styles.cardBody}>
+        <Heading as="h4" className={styles.cardTitle}>
+          {name}
         </Heading>
-        <p className="hero__subtitle">{siteConfig.tagline}</p>
-        <div className={styles.buttons}>
-          <Link
-            className="button button--secondary button--lg"
-            to="/docs/intro">
-            Docusaurus Tutorial - 5min ⏱️
-          </Link>
-        </div>
+        {description && <p className={styles.cardDescription}>{description}</p>}
       </div>
-    </header>
+    </Link>
   );
 }
 
 export default function Home(): ReactNode {
   const {siteConfig} = useDocusaurusContext();
   return (
-    <Layout
-      title={`Hello from ${siteConfig.title}`}
-      description="Description will go into a meta tag in <head />">
-      <HomepageHeader />
-      <main>
-        <HomepageFeatures />
+    <Layout title={siteConfig.title} description={siteConfig.tagline}>
+      <main className={styles.page}>
+        <Heading as="h1" className={styles.title}>
+          {siteConfig.title}
+        </Heading>
+        <p className={styles.subtitle}>{siteConfig.tagline}</p>
+
+        <Link
+          className="button button--primary button--lg"
+          href="https://discord.gg/A3rEz5zSwC">
+          Join our Discord for support
+        </Link>
+
+        <Heading as="h2" className={styles.sectionTitle}>
+          Plugins
+        </Heading>
+        <div className={styles.grid}>
+          {plugins.map((plugin) => (
+            <PluginCard key={plugin.name} {...plugin} />
+          ))}
+        </div>
       </main>
     </Layout>
   );

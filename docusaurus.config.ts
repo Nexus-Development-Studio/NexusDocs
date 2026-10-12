@@ -97,6 +97,11 @@ const config: Config = {
           label: 'GitHub',
           position: 'right',
         },
+        {
+          href: 'https://discord.gg/KxPE2bK5Bu',
+          label: 'Discord',
+          position: 'right',
+        },
       ],
     },
     footer: {
@@ -121,7 +126,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Nexus Development Studio, Inc. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Nexus Development Studio. Built with Docusaurus.`,
     },
     prism: {
       theme: prismThemes.github,

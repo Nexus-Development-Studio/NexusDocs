@@ -18,14 +18,23 @@ type Plugin = {
 const plugins: Plugin[] = [
   {
     name: 'NexusCore',
-    link: '/docs/nexuscore/commands',
+    link: '/docs/core',
     cover: '/img/core.png',
   },
   {
     name: 'NexusAuctionHouse',
-    description: 'NexusAuctionHousePlus is also included in this doc!',
-    link: '/docs/nah/installation',
+    link: '/docs/nah',
     cover: '/img/nah.png',
+  },,
+  {
+    name: 'DeathLogger',
+    link: '/docs/dl',
+    cover: '/img/dl.png',
+  },,
+  {
+    name: 'NexusAuctionHouse+',
+    link: '/docs/nahp',
+    cover: '/img/nahp.png',
   },
 ];
 

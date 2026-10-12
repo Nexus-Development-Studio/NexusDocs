@@ -5,7 +5,7 @@ sidebar_position: 4
 
 # Configuration
 
-The plugin includes a configuration file and the language system, which you can read about on [this](/core/language-configuration) page.
+The plugin includes a configuration file and the language system, which you can read about on [this](https://docs.synkdev.cc/core/language-configuration) page.
 
 ## Main configuration <a href="#main-configuration" id="main-configuration"></a>
 
@@ -18,7 +18,7 @@ autoupdate: true
 
 #### Lang <a href="#lang" id="lang"></a>
 
-Read about this in the [language page](https://docs.nexusdev.cc/nexuscore/language-configuration).
+Read about this in the [language page](https://docs.synkdev.cc/docs/core/language-configuration).
 
 #### Autoupdate <a href="#autoupdate" id="autoupdate"></a>
 

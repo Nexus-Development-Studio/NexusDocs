@@ -5,7 +5,7 @@ sidebar_position: 3
 # Commands and permissions
 
 * `/nc reload`
-  * Reloads the plugin's [configuration](/core/configuration) and language
+  * Reloads the plugin's [configuration](https://docs.synkdev.cc/core/configuration) and language
   * Permission: `nexuscore.command.reload`
 * `/nc support <start/end>`
   * Starts or ends the ongoing remote support session (requires your agreement)

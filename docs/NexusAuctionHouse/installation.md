@@ -7,7 +7,7 @@ sidebar_position: 2
 
 ## Dependencies
 
-* A Minecraft server above 1.18 (Folia, Spigot and all major Paper forks are supported, except Leaf)
+* A Minecraft server above 1.18 (Spigot and all major Paper forks are supported, except Folia)
 * [Vault](https://www.spigotmc.org/resources/vault.34315/)
 * An economy plugin ([EssentialsX](https://essentialsx.net/) recommended)
   * Also supported (NAH+ only): VaultUnlocked, ExcellentEconomy, PlayerPoints

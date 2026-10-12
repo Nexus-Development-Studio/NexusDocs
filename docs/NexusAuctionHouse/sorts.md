@@ -17,7 +17,7 @@ Item sorts are the items on the left of the main menu. They can be edited from t
 
 The icon can be renamed and its type changed, from the two items on the left of the sort customization menu.
 
-**Img**
+![Item sorts Showcase](../../static/img/showcase-sorts.png)
 
 ### Contents
 

@@ -93,6 +93,18 @@ const config: Config = {
           label: 'NexusAuctionHouse',
         },
         {
+          type: 'docSidebar',
+          sidebarId: 'nahpSidebar',
+          position: 'left',
+          label: 'NexusAuctionHouse+',
+        },
+        {
+          type: 'docSidebar',
+          sidebarId: 'dlSidebar',
+          position: 'left',
+          label: 'DeathLogger',
+        },
+        {
           href: 'https://github.com/Nexus-Development-Studio/',
           label: 'GitHub',
           position: 'right',

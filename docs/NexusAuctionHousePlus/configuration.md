@@ -14,6 +14,26 @@ After installing the plugin, you will be pretty much ready to go. However, you c
 *Can be found in /plugins/NexusAuctionHousePlus/config.yml*
 
 ```yaml
+data: #See https://docs.synkdev.cc/docs/nahp/multiserver
+  enable-migration: true #If set to true, will migrate data from the local files (if they exist) to the database
+  database: #Fill this wether you're using multiserver or not. Will be used for messaging if Redis isn't picked.
+    enabled: false #If set to false, will store all data locally on a server file
+    type: MYSQL #Options: MYSQL, MARIADB
+    database: nahp
+    host: 0.0.0.0
+    port: 3306
+    username: default
+    password: P4ssw0rd!
+    useSsl: false
+  multiserver: #Full setup guide at https://nexusdev.gitbook.io/. Requires database to be enabled.
+    enabled: false #Skip messaging and Redis if set to false
+    server-name: smp #Must be unique!
+    redis: #Used to communicate between servers
+      host: 0.0.0.0
+      port: 6379
+      username: default #optional, leave blank if not needed
+      password: P4ssw0rd! #optional, leave blank if not needed
+      useSsl: false
 tax:
   sell-tax: 5 #Percentage of the sell price that players will have to pay in order to put their items in auction. Set to 0 to disable
   buy-tax: 5 #Percentage of the buy price that players will have to pay to buy an item. Set to 0 to disable
@@ -41,6 +61,9 @@ leaderboard:
   empty-head-texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDEzZTk2ZGY2ZWQ0YjcwYTVhNzBmYzI5ZGNkZTkzMTRkYmU5NzY2OTY0NzRmMTIwZTBiMzBlYTVkN2I5NmIzYSJ9fX0=" #Texture given to the head if a slot is empty. Find this texture on any skin/head website
 use-small-caps: false #Replace all possible text with small caps. See example at https://lingojam.com/smallcapstextgenerator
 ```
+
+#### Data
+See [Multiserver](https://docs.synkdev.cc/docs/nahp/multiserver "mention").
 
 #### Taxes
 

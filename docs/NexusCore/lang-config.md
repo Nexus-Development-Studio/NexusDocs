@@ -9,7 +9,7 @@ The language system used by all our plugins is based on NexusCore.
 
 It allows you to use several languages in plugins without having to make all the translations yourself, as they are made by the community.
 
-You can contribute to these translations on our [Crowdin](https://crowdin.com/project/synkplugins).
+You can contribute to these translations on our [Weblate website](https://lang.nexusdevs.cc/).
 
 ## Configuring the language <a href="#configuring-the-language" id="configuring-the-language"></a>
 

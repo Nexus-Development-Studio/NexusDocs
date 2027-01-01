@@ -105,6 +105,11 @@ const config: Config = {
           label: 'DeathLogger',
         },
         {
+          href: 'https://nexusdevs.cc',
+          label: 'Website',
+          position: 'right',
+        },
+        {
           href: 'https://github.com/Nexus-Development-Studio/',
           label: 'GitHub',
           position: 'right',

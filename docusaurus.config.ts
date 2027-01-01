@@ -77,7 +77,7 @@ const config: Config = {
       title: 'Nexus Development Studio Docs',
       logo: {
         alt: 'Nexus Development Studio Docs Logo',
-        src: 'img/logo.svg',
+        src: 'img/favicon.ico',
       },
       items: [
         {
